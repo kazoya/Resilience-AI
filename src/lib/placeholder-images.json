@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "architecture-diagram-placeholder",
+      "description": "A placeholder for a generated architecture diagram.",
+      "imageUrl": "https://picsum.photos/seed/arch1/1024/768",
+      "imageHint": "network diagram"
+    }
+  ]
+}
